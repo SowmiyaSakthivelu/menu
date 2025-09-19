@@ -95,9 +95,9 @@ button {
     font-family: var(--ffPrimary);
     color: var(--lightColor);
     font-size: 2.3rem;
-    font-weight: 400;
-    line-height: 1;
-    letter-spacing: 0.1rem;
+    font-weight: 300;
+    line-height: 0.7;
+    
 
     cursor: pointer;
     border: none;
@@ -187,6 +187,7 @@ button:hover {
 .menuBlocktwo {
 
     /* background-color: rgb(52, 161, 154); */
+    padding: 2rem;
 
 
 }
@@ -218,9 +219,7 @@ button:hover {
     margin: 2rem 0rem;
 }
 
-.menuBox button {
-    
-}
+.menuBox button {}
 
 /* Our Menu code */
 
@@ -251,35 +250,36 @@ button:hover {
 /* Small devices (landscape phones, upto 576px and below) */
 /* @media (width <=576px) */
 @media (max-width: 576px) {
+
     .grid-1,
     .menuBodyone,
     .grid-3,
     .grid-4 {
-      grid-template-columns: 1fr;
-      padding: 0rem 1rem;
+        grid-template-columns: 1fr;
+        padding: 0rem 1rem;
     }
-  }
-  
-  /* Medium devices (tablets, upto 768px and above) */
-  /* @media (width >=577px) and (width <=768px) */
-  @media (min-width: 577px) and (max-width: 768px) {
+}
+
+/* Medium devices (tablets, upto 768px and above) */
+/* @media (width >=577px) and (width <=768px) */
+@media (min-width: 577px) and (max-width: 768px) {
     /* write code here */
-  }
-  
-  /* Large devices (Laptops, upto 992px and above) */
-  /* @media (width >=769px) and (width <=992px) */
-  @media (min-width: 769px) and (max-width: 992px) {
+}
+
+/* Large devices (Laptops, upto 992px and above) */
+/* @media (width >=769px) and (width <=992px) */
+@media (min-width: 769px) and (max-width: 992px) {
     /* write code here */
-  }
-  
-  /* X-Large devices (large desktops, upto 1200px and above) */
-  /* @media (width >=993px) and (width <=1200px) */
-  @media (min-width: 993px) and (max-width: 1200px) {
+}
+
+/* X-Large devices (large desktops, upto 1200px and above) */
+/* @media (width >=993px) and (width <=1200px) */
+@media (min-width: 993px) and (max-width: 1200px) {
     /* write code here */
-  }
-  
-  /* XX-Large devices (larger desktops, upto 1400px and above) */
-  /* @media (width >=1200px) */
-  @media (min-width: 1201px) {
+}
+
+/* XX-Large devices (larger desktops, upto 1400px and above) */
+/* @media (width >=1200px) */
+@media (min-width: 1201px) {
     /* write code here */
-  }
+}
